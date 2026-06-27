@@ -3,7 +3,7 @@ import Features from "../components/Features";
 
 function Home() {
   return (
-    <main>
+    <main className="main">
       <Hero />
       <Features />
     </main>

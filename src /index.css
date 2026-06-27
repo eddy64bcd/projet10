@@ -15,6 +15,8 @@ body {
 
 .main {
   flex: 1;
+  background-color: #fff;
+
 }
 
 .bg-dark {
@@ -39,7 +41,10 @@ body {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 5px 20px;
+  padding: 15px 5%;
+  background-color: #fff;
+  max-width: 100%;
+  width: 80%;
 }
 
 .main-nav a {
@@ -49,6 +54,7 @@ body {
 
 .main-nav a.router-link-exact-active {
   color: #42b983;
+  font-size: 3.2rem;
 }
 
 .main-nav-item {
@@ -66,8 +72,7 @@ body {
 }
 
 .main-nav-logo-image {
-  max-width: 100%;
-  width: 200px;
+  width: 400px;
 }
 
 .hero {
@@ -98,6 +103,19 @@ body {
 .hero-content .text {
   margin-bottom: 0;
   font-size: 0.9rem;
+}
+
+.main-nav-item {
+  background: "none";
+  border: "none";
+  cursor: "pointer";
+  font: "inherit";
+
+}
+.header-nav {
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 
 @media (min-width: 920px) {
@@ -215,18 +233,19 @@ body {
 }
 
 .account {
+  background-color: #2d2d2d;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  width: 80%;
+  height: 190px;
+  margin: 0 auto 1.5rem;
+  padding: 1.5rem 2rem;
   display: flex;
   justify-content: space-between;
   align-items: center;
-  border: 1px solid black;
-  background-color: #fff;
-  width: 80%;
-  margin: 0 auto;
-  flex-direction: column;
-  padding: 1.5rem;
   box-sizing: border-box;
   text-align: left;
-  margin-bottom: 2rem;
 }
 
 .account-amount {
@@ -251,6 +270,25 @@ body {
   flex: 1;
 }
 
+.account-title,
+.account-amount,
+.account-amount-description {
+  color: #fff;
+}
+
+.account-arrow {
+  background: none;
+  color: #fff;
+  font-size: 5rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.account-arrow:hover {
+  background-color: rgba(255,255,255,0.1);
+}
 .edit-button {
   border-color: #00bc77;
   background-color: #00bc77;
@@ -288,4 +326,121 @@ body {
   .transaction-button {
     width: 200px;
   }
+}
+
+.edit-title {
+  color: #fff;
+  font-size: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.edit-form {
+  display: inline-block;
+  width: 15%;
+  text-align: left;
+}
+
+.edit-form-row {
+  display: flex;
+  width: 90%;
+  align-items: center;
+  margin-bottom: 1rem;
+  gap: 1rem;
+}
+
+.edit-form-row label {
+  width: 110px;
+  font-weight: bold;
+  color: #fff;
+  text-align: right;
+}
+
+.edit-form-row input {
+  padding: 5px 10px;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  width: 150px;
+}
+
+.edit-form-row input:disabled {
+  background-color: #e0e0e0;
+  color: #999;
+  cursor: not-allowed;
+}
+
+.edit-form-actions {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 2.5rem;
+}
+
+.edit-button {
+  padding: 10px 30px;
+  height: 50px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 1rem;
+  border-color: #00bc77;
+  background-color: #00bc77;
+  color: #fff;
+  font-weight: bold;
+}
+
+.edit-section {
+  background: transparent;
+  width: auto;
+  margin: 2rem auto;
+  padding: 1rem;
+}
+
+.edit-title {
+  color: #636060;
+  font-size: 2.5rem;
+}
+
+.edit-form-row label {
+  color: #222;
+}
+
+.main-nav-items {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  
+}
+
+.nav-username {
+  color: #00bc77;
+  font-weight: bold;
+  font-size: 2rem;
+  margin-right: 2.5rem;
+}
+
+.nav-icon {
+  color: #00bc77;
+  font-size: 2.5rem;
+  margin-right: 2rem;
+}
+
+.nav-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+}
+
+.fa-user{
+  color: #ffffff;
+  border: 2px solid #00bc77;
+  background-color: #00bc77;
+  border-radius: 50%;
+  padding: 1.5rem;
+}
+
+.fa-user-circle{
+  color: #222222;
+  font-size: 2.5rem;
+  margin-right: 2rem;
 }

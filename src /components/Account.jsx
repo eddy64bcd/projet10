@@ -7,7 +7,9 @@ function Account({ title, amount, description }) {
         <p className="account-amount-description">{description}</p>
       </div>
       <div className="account-content-wrapper cta">
-        <button className="transaction-button">View transactions</button>
+        <button className="account-arrow">
+          <i className="fa fa-chevron-right"></i>
+        </button>
       </div>
     </section>
   );
