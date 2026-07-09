@@ -10,45 +10,12 @@ function User() {
   const { firstName, lastName,userName, error } = useSelector((state) => state.auth);
   const [isEditing, setIsEditing] = useState(false);
   const [draftUserName, setDraftUserName] = useState("");
-  const [accounts, setAccounts] = useState([]);
+  const { accounts } = useSelector((state) => state.accounts); // Assuming you have an accounts slice in your Redux store
 
-  const getToken = () =>
-    localStorage.getItem("token") || sessionStorage.getItem("token");
-
- useEffect(() => {
-  if (location.state?.openEdit) {
-    setIsEditing(true);
-  }
-  }, [location.state]);
-  // Récupération du profil au chargement (via Redux)
   useEffect(() => {
     dispatch(fetchUserProfile());
   }, [dispatch]);
-
-  // Récupération des comptes (reste en fetch local, pas encore dans Redux)
-  useEffect(() => {
-    const fetchAccounts = async () => {
-      try {
-        const response = await fetch(
-          "http://localhost:3001/api/v1/user/accounts",
-          {
-            method: "GET",
-            headers: {
-              "Content-Type": "application/json",
-              Authorization: `Bearer ${getToken()}`,
-            },
-          }
-        );
-        if (!response.ok) return;
-        const data = await response.json();
-        setAccounts(data.body);
-      } catch (err) {
-        console.error(err);
-      }
-    };
-    fetchAccounts();
-  }, []);
-
+  
   const handleEditClick = () => {
    setDraftUserName(userName); // Initialize draft with current userName
     setIsEditing(true);
@@ -114,7 +81,8 @@ function User() {
       <h2 className="sr-only">Accounts</h2>
       {accounts.map((account) => (
         <Account
-          key={account.id || account._id}
+          key={account.id}
+          id={account.id}
           title={account.title}
           amount={account.amount}
           description={account.description}

@@ -4,6 +4,7 @@ import Footer from "./components/Footer";
 import Home from "./pages/Home";
 import SignIn from "./pages/SignIn";
 import User from "./pages/User";
+import TransactionPage from "./pages/TransactionPage";
 
 function App() {
   return (
@@ -14,6 +15,7 @@ function App() {
         <Route path="/sign-in" element={<SignIn />} />
         <Route path="/user" element={<User />} />
         <Route path="/settings" element={<User />} />
+        <Route path="/user/accounts/:accountId/transactions" element={<TransactionPage />} />
       </Routes>
       <Footer />
     </Router>
