@@ -2,10 +2,8 @@ import { useState, useEffect } from "react";
 import { useDispatch, useSelector } from "react-redux";
 import { fetchUserProfile, updateUserName } from "../redux/authSlice";
 import Account from "../components/Account";
-import {useLocation} from "react-router-dom";
 
 function User() {
-  const location = useLocation();
   const dispatch = useDispatch();
   const { firstName, lastName,userName, error } = useSelector((state) => state.auth);
   const [isEditing, setIsEditing] = useState(false);
