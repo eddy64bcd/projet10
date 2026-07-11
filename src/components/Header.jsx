@@ -37,10 +37,12 @@ function Header() {
           </>
           ) : (
               <>
-          <img className="main-nav-logo-image" src={logo2} alt="Argent Bank Logo" />  
-          <Link className="main-nav-item" to="/sign-in">
-            <i className="fa fa-user-circle"></i> Sign In
-          </Link>
+            <Link className="main-nav-logo" to="/"> 
+              <img className="main-nav-logo-image" src={logo2} alt="Argent Bank Logo" />  
+            </Link>
+            <Link className="main-nav-item" to="/sign-in">
+              <i className="fa fa-user-circle"></i> Sign In
+            </Link>
          </>       
         )}
       

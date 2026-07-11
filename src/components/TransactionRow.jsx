@@ -80,7 +80,7 @@ function TransactionRow({ transaction, accountId }) {
                       autoFocus
                       onClick={(e) => e.stopPropagation()}
                     />
-                  ) : (
+                   ) : (
                     <>
                       {transaction.note || "—"}
                       <button
