@@ -41,7 +41,7 @@ function Header() {
               <img className="main-nav-logo-image" src={logo2} alt="Argent Bank Logo" />  
             </Link>
             <Link className="main-nav-item" to="/sign-in">
-              <i className="fa fa-user-circle"></i> Sign In
+              <i className="fa fa-user-circle user-icon"></i> Sign In
             </Link>
          </>       
         )}

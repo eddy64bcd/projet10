@@ -44,7 +44,7 @@ function TransactionRow({ transaction, accountId }) {
       {/* Détails dépliables */}
       {isOpen && (
         <tr className="transaction-details">
-          <td colSpan="5">
+          <td colSpan="5" className="transaction-details-td">
             <div className="transaction-details-content">
               <div className="transaction-detail-row">
                 <span className="detail-label">Transaction type</span>
@@ -53,8 +53,9 @@ function TransactionRow({ transaction, accountId }) {
 
               <div className="transaction-detail-row">
                 <span className="detail-label">Category</span>
-                <span className="detail-value">
-                  <select
+                  <span className="detail-value">
+                   <span className="select-wrapper">
+                   <select
                     className="detail-select"
                     value={transaction.category}
                     onChange={handleCategoryChange}
@@ -63,7 +64,10 @@ function TransactionRow({ transaction, accountId }) {
                     {CATEGORIES.map((cat) => (
                       <option key={cat} value={cat}>{cat}</option>
                     ))}
-                  </select>
+                    </select>
+                    
+                  <i className="fa fa-pencil select-icon"></i>
+                   </span>
                 </span>
               </div>
 
