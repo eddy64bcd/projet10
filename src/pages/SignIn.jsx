@@ -41,11 +41,11 @@ function SignIn() {
     <main className="main-sign bg-dark">
       <section className="sign-in-content">
         <i className="fa fa-user-circle sign-in-icon"></i>
-        <h1>Sign In</h1>
+        <h1>Se connecter</h1>
         {status === "failed" && <p style={{ color: "red" }}>{error}</p>}
         <form onSubmit={handleSubmit}>
           <div className="input-wrapper">
-            <label htmlFor="email">Username</label>
+            <label htmlFor="email">Nom d'utilisateur</label>
             <input
               type="text"
               id="email"
@@ -54,7 +54,7 @@ function SignIn() {
             />
           </div>
           <div className="input-wrapper">
-            <label htmlFor="password">Password</label>
+            <label htmlFor="password">Mot de passe</label>
             <input
               type="password"
               id="password"
@@ -69,10 +69,10 @@ function SignIn() {
               checked={remember}
               onChange={(e) => setRemember(e.target.checked)}
             />
-            <label htmlFor="remember-me">Remember me</label>
+            <label htmlFor="remember-me">Se souvenir de moi</label>
           </div>
           <button className="sign-in-button" type="submit">
-            Sign In
+            Se connecter
           </button>
         </form>
       </section>

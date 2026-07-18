@@ -6,22 +6,20 @@ const featuresData = [
   {
     id: 1,
     icon: iconChat,
-    title: "You are our #1 priority",
-    text:
-      "Need to talk to a representative? You can get in touch through our 24/7 chat or through a phone call in less than 5 minutes.",
+    title: "Vous êtes notre priorité n°1",
+    text: "Besoin de parler à un représentant? Vous pouvez entrer en contact grâce à notre chat 24/7 ou par un appel téléphonique en moins de 5 minutes.",
   },
   {
     id: 2,
     icon: iconMoney,
-    title: "More savings means higher rates",
-    text: "The more you save with us, the higher your interest rate will be!",
+    title: "Plus de économies signifient des taux plus élevés",
+    text: "Plus vous économisez avec nous, plus votre taux d'intérêt sera élevé!",
   },
   {
     id: 3,
     icon: iconSecurity,
-    title: "Security you can trust",
-    text:
-      "We use top of the line encryption to make sure your data and money is always safe.",
+    title: "Sécurité à laquelle vous pouvez faire confiance",
+    text: "Nous utilisons une technologie de cryptage de pointe pour nous assurer que vos données et votre argent soient toujours en sécurité.",
   },
 ];
 

@@ -37,10 +37,10 @@ function User() {
         {isEditing ? (
           <>
    <div className="edit-section">
-            <h2 className="edit-title">Edit user info</h2>
+            <h2 className="edit-title">Informations de l'utilisateur</h2>
     <div className="edit-form">
       <div className="edit-form-row">
-        <label htmlFor="user-name">User name :</label>
+        <label htmlFor="user-name">pseudo :</label>
         <input
           type="text"
           id="user-name"
@@ -49,16 +49,16 @@ function User() {
         />
       </div>
       <div className="edit-form-row">
-        <label htmlFor="first-name">First name :</label>
+        <label htmlFor="first-name">Prénom :</label>
         <input type="text" id="first-name" value={firstName} disabled />
       </div>
       <div className="edit-form-row">
-        <label htmlFor="last-name">Last name :</label>
+        <label htmlFor="last-name">Nom :</label>
         <input type="text" id="last-name" value={lastName} disabled />
       </div>
       <div className="edit-form-actions">
-        <button className="edit-button" onClick={handleSave}>Save</button>
-        <button className="edit-button" onClick={handleCancel}>Cancel</button>
+        <button className="edit-button" onClick={handleSave}>Enregistrer</button>
+        <button className="edit-button" onClick={handleCancel}>Annuler</button>
       </div>
     </div>
    </div>
@@ -66,17 +66,17 @@ function User() {
         ) : (
           <>
             <h1>
-              Welcome back
+              Content de vous revoir, <br />
               <br />
               {firstName} {lastName}!
             </h1>
             <button className="edit-button" onClick={handleEditClick}>
-              Edit Name
+             Editer le nom d'utilisateur
             </button>
           </>
         )}
       </div>
-      <h2 className="sr-only">Accounts</h2>
+      <h2 className="sr-only">Comptes</h2>
       {accounts.map((account) => (
         <Account
           key={account.id}

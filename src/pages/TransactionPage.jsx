@@ -41,7 +41,7 @@ function TransactionPage() {
               <tr>
                 <th>Date</th>
                 <th>Description</th>
-                <th>Amount</th>
+                <th>Montant</th>
                 <th>Balance</th>
                 <th></th>
               </tr>

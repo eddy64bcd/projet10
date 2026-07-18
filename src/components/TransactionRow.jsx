@@ -2,7 +2,7 @@ import { useState } from "react";
 import { useDispatch } from "react-redux";
 import { updateCategory, updateNote } from "../redux/transactionsSlice";
 
-const CATEGORIES = ["Food", "Entertainment", "Shopping", "Transport", "Health", "Savings", "Other"];
+const CATEGORIES = ["Alimentation", "Abonnements", "Shopping", "Transport", "Santé", "Economie", "Autre"];
 
 function TransactionRow({ transaction, accountId }) {
   const dispatch = useDispatch();
@@ -47,12 +47,12 @@ function TransactionRow({ transaction, accountId }) {
           <td colSpan="5" className="transaction-details-td">
             <div className="transaction-details-content">
               <div className="transaction-detail-row">
-                <span className="detail-label">Transaction type</span>
+                <span className="detail-label">Type de transaction</span>
                 <span className="detail-value">{transaction.transactionType}</span>
               </div>
 
               <div className="transaction-detail-row">
-                <span className="detail-label">Category</span>
+                <span className="detail-label">Catégorie</span>
                   <span className="detail-value">
                    <span className="select-wrapper">
                    <select
