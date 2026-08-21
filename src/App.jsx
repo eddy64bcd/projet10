@@ -5,6 +5,7 @@ import Home from "./pages/Home";
 import SignIn from "./pages/SignIn";
 import User from "./pages/User";
 import TransactionPage from "./pages/TransactionPage";
+import PrivateRoute from "./components/PrivateRoute";
 
 function App() {
   return (
@@ -13,9 +14,9 @@ function App() {
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/sign-in" element={<SignIn />} />
-        <Route path="/user" element={<User />} />
-        <Route path="/settings" element={<User />} />
-        <Route path="/user/accounts/:accountId/transactions" element={<TransactionPage />} />
+        <Route path="/user" element={<PrivateRoute><User /></PrivateRoute>} />
+        <Route path="/settings" element={<PrivateRoute><User /></PrivateRoute>} />
+        <Route path="/user/accounts/:accountId/transactions" element={<PrivateRoute><TransactionPage /></PrivateRoute>} />
       </Routes>
       <Footer />
     </Router>

@@ -2,13 +2,21 @@ import { useState, useEffect } from "react";
 import { useDispatch, useSelector } from "react-redux";
 import { fetchUserProfile, updateUserName } from "../redux/authSlice";
 import Account from "../components/Account";
+import {useLocation} from "react-router-dom";
 
 function User() {
+  const location = useLocation();
   const dispatch = useDispatch();
   const { firstName, lastName,userName, error } = useSelector((state) => state.auth);
   const [isEditing, setIsEditing] = useState(false);
   const [draftUserName, setDraftUserName] = useState("");
   const { accounts } = useSelector((state) => state.accounts); // Assuming you have an accounts slice in your Redux store
+
+useEffect(() => {
+    if (location.state?.openEdit) {
+      setIsEditing(true);
+    }
+  }, []);
 
   useEffect(() => {
     dispatch(fetchUserProfile());
