@@ -12,15 +12,16 @@ function User() {
   const [draftUserName, setDraftUserName] = useState("");
   const { accounts } = useSelector((state) => state.accounts); // Assuming you have an accounts slice in your Redux store
 
-useEffect(() => {
-    if (location.state?.openEdit) {
-      setIsEditing(true);
-    }
-  }, []);
+ useEffect(() => {
+  dispatch(fetchUserProfile());
+}, [dispatch]);
 
-  useEffect(() => {
-    dispatch(fetchUserProfile());
-  }, [dispatch]);
+useEffect(() => {
+  if (location.state?.openEdit && userName) {
+    setDraftUserName(userName);
+    setIsEditing(true);
+  }
+}, [location.state, userName]);
   
   const handleEditClick = () => {
    setDraftUserName(userName); // Initialize draft with current userName

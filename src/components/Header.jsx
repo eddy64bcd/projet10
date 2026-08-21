@@ -27,7 +27,7 @@ function Header() {
       <div className="main-nav-items">
               <span className="nav-username">{userName || firstName}</span>
               <i className="fa fa-user nav-icon "></i>
-            <Link className="main-nav-item" to="/user" state={{openEdit: true}}>
+            <Link className="main-nav-item" to="/settings" state={{openEdit: true}}>
               <i className="fa fa-cog nav-icon"></i>
             </Link>
             <button className="main-nav-item nav-btn" onClick={handleSignOut}>
